@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign In | Auth Portal</title>
+  <meta name="description" content="Sign in to access your secure dashboard. Glassmorphism responsive user authentication.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Glowing Background Blobs -->
+  <div class="bg-blobs">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+  </div>
+
+  <!-- Main Container -->
+  <main class="container">
+    <div class="auth-card">
+      <div class="auth-header">
+        <h1>Welcome Back</h1>
+        <p>Sign in to your secure account dashboard</p>
+      </div>
+
+      <form id="loginForm" novalidate>
+        <!-- Email/Username Field -->
+        <div class="form-group" id="group-identifier">
+          <label class="form-label" for="identifier">Email or Username</label>
+          <div class="input-container">
+            <!-- SVG User Icon -->
+            <svg class="input-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+              <circle cx="12" cy="7" r="4"></circle>
+            </svg>
+            <input 
+              type="text" 
+              id="identifier" 
+              class="form-input" 
+              placeholder="Enter your email or username" 
+              autocomplete="username" 
+              required
+            >
+          </div>
+          <span class="form-error-msg" id="error-identifier"></span>
+        </div>
+
+        <!-- Password Field -->
+        <div class="form-group" id="group-password">
+          <label class="form-label" for="password">Password</label>
+          <div class="input-container">
+            <!-- SVG Lock Icon -->
+            <svg class="input-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+              <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+            </svg>
+            <input 
+              type="password" 
+              id="password" 
+              class="form-input" 
+              placeholder="Enter your password" 
+              autocomplete="current-password" 
+              required
+            >
+            <button type="button" class="password-toggle" data-target="password" aria-label="Toggle Password Visibility">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                <circle cx="12" cy="12" r="3"></circle>
+              </svg>
+            </button>
+          </div>
+          <span class="form-error-msg" id="error-password"></span>
+        </div>
+
+        <button type="submit" class="btn-primary" id="btnSubmit">
+          <span>Sign In</span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="5" y1="12" x2="19" y2="12"></line>
+            <polyline points="12 5 19 12 12 19"></polyline>
+          </svg>
+        </button>
+      </form>
+
+      <div class="auth-footer">
+        Don't have an account? <a href="register.html" class="auth-link">Register</a>
+      </div>
+    </div>
+  </main>
+
+  <!-- Dynamic Notification Toasts -->
+  <div class="toast-container" id="toastContainer"></div>
+
+  <script src="js/login.js"></script>
+</body>
+</html>
